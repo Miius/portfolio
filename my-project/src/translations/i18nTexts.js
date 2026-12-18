@@ -56,7 +56,7 @@ const i18nTexts = {
         ButtonSendForm_Contact: 'Enviar',
         ResponseSendForm_Contact: 'Mensagem Enviada',
         NameLogoContact: 'Miius',
-        TelephoneLogoContact: '+55 (31) 99330-3861',
+        TelephoneLogoContact: '+351 963 492 124',
         CopyEmailContact: 'Copiar Email',
 
         TitlePage_Footer: 'MIIUS',
@@ -125,7 +125,7 @@ const i18nTexts = {
         ButtonSendForm_Contact: 'Send',
         ResponseSendForm_Contact: 'Message Sent',
         NameLogoContact: 'Miius',
-        TelephoneLogoContact: '+55 (31) 99330-3861',
+        TelephoneLogoContact: '+351 963 492 124',
         CopyEmailContact: 'Copy Email',
 
         TitlePage_Footer: 'MIIUS',
